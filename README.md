@@ -20,10 +20,10 @@ AE2 UEL Comfort was created with the help of AI for personal use. Its features a
 ## Installation
 
 1. Set up Minecraft **1.12.2** with **Java 25**, **Cleanroom 0.7.14-alpha** and **AE2 UEL v0.56.7** with its dependencies.
-2. Download `ae2uelcomfort-0.1.jar` from [Releases](https://github.com/Vendory/AE2-UEL-Comfort/releases) and place it in your `mods` folder.
+2. Download `ae2uelcomfort-0.1.1.jar` from [Releases](https://github.com/Vendory/AE2-UEL-Comfort/releases) and place it in your `mods` folder.
 3. For the full multiplayer feature set, install the same addon version on the client and server.
 
-If you installed an earlier build of 0.1, back up your world and remove the previous JAR before installing this one. Update both sides together. The mod ID changed, so do not load both builds at once.
+When updating from 0.1, back up your world and replace the old JAR. Do not load both versions at once.
 
 To craft the **Universal Wireless Terminal**, combine an AE2 **Wireless Terminal** and a **Wireless Pattern Terminal** anywhere in the crafting grid. Link it to your ME network and charge it as you would a regular AE2 wireless terminal.
 
@@ -63,7 +63,7 @@ For compatibility settings, edit `config/ae2uelcomfort.cfg` and restart the game
 ## Known Limitations
 
 - When you hover over several encoded patterns in quick succession, ChromaticTooltips may show the previous recipe for a frame or two.
-- The CPU table needs the addon on the server. Version 0.1 was tested in single-player. Dedicated server testing is still pending.
+- The CPU table needs the addon on the server. Testing so far covers single-player. Dedicated server testing is still pending.
 
 ## Building from Source
 
@@ -72,12 +72,12 @@ Use **JDK 25** as your default JDK and install **JDK 8** alongside it for the `r
 ```bash
 git clone https://github.com/Vendory/AE2-UEL-Comfort.git
 cd AE2-UEL-Comfort
-./gradlew build "-PreleaseVersion=0.1"
+./gradlew build "-PreleaseVersion=0.1.1"
 ```
 
-On Windows, run `.\gradlew.bat build "-PreleaseVersion=0.1"` in PowerShell. Use `.\gradlew.bat runClient` to launch a development client.
+On Windows, run `.\gradlew.bat build "-PreleaseVersion=0.1.1"` in PowerShell. Use `.\gradlew.bat runClient` to launch a development client. Its maximum heap is 6 GB by default. Change `client_max_heap` in `gradle.properties` to adjust it.
 
-The playable JAR is `build/libs/ae2uelcomfort-0.1.jar`. Without `releaseVersion`, Gradle derives the development version from Git.
+The playable JAR is `build/libs/ae2uelcomfort-0.1.1.jar`. Without `releaseVersion`, Gradle derives the development version from Git.
 
 ## Issues
 

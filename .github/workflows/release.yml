@@ -16,6 +16,8 @@ jobs:
   release:
     uses: CleanroomMC/Conventions/.github/workflows/release.yml@1.4.0
     with:
+      artifact-path: 'build/libs/ae2uelcomfort-${{ github.ref_name }}.jar'
+      cliff-config: .github/release-cliff.toml
       # reobfJar needs Java 8. Keep Java 25 last so it runs Gradle.
       java-version: |
         8
