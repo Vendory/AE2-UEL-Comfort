@@ -93,6 +93,7 @@ cleanroom {
         client {
             configure {
                 username = minecraft_username
+                maxHeapSize = client_max_heap
                 jvmArgs extra_jvm_args.tokenize()
                 if (coremod_plugin_class) jvmArgs "-Dfml.coreMods.load=${coremod_plugin_class}"
             }
