@@ -1,0 +1,8 @@
+{
+  "package": "com.example.ae2craftableplus.mixin.hotbar",
+  "required": false,
+  "minVersion": "0.8",
+  "compatibilityLevel": "JAVA_25",
+  "refmap": "mixins.ae2craftableplus.refmap.json",
+  "client": ["HotbarOverlayMixin"]
+}

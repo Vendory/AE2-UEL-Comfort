@@ -1,0 +1,10 @@
+{
+  "package": "com.example.ae2craftableplus.mixin.restock",
+  "required": false,
+  "plugin": "com.example.ae2craftableplus.compat.CompatibilityPlugin",
+  "minVersion": "0.8",
+  "compatibilityLevel": "JAVA_25",
+  "refmap": "mixins.ae2craftableplus.refmap.json",
+  "mixins": ["WindowClickMixin", "PatternShiftMixin"],
+  "client": ["PatternCountMixin"]
+}

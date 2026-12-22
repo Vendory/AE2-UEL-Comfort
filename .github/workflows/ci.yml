@@ -1,0 +1,24 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+      - 'develop/**'
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review, review_requested]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    uses: CleanroomMC/Conventions/.github/workflows/build.yml@1.4.0
+    with:
+      release-branch: main
+      # reobfJar needs Java 8. Keep Java 25 last so it runs Gradle.
+      java-version: |
+        8
+        25
+      build-scan-publish: false
