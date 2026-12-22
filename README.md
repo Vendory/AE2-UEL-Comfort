@@ -1,4 +1,4 @@
-# AE2 Comfort
+# AE2 UEL Comfort
 
 [![Build](https://github.com/Vendory/AE2-UEL-Comfort/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Vendory/AE2-UEL-Comfort/actions/workflows/ci.yml)
 ![Minecraft](https://img.shields.io/badge/Minecraft-1.12.2-green)
@@ -6,7 +6,7 @@
 
 A quality-of-life addon for **AE2 Unofficial Extended Life** on **Minecraft 1.12.2** with Cleanroom. One wireless terminal gives you access to crafting, patterns, interfaces and fluids.
 
-AE2 Comfort was created with the help of AI for personal use. Its features and default settings reflect the needs of one specific modpack and playstyle.
+AE2 UEL Comfort was created with the help of AI for personal use. Its features and default settings reflect the needs of one specific modpack and playstyle.
 
 ## Features
 
@@ -20,8 +20,10 @@ AE2 Comfort was created with the help of AI for personal use. Its features and d
 ## Installation
 
 1. Set up Minecraft **1.12.2** with **Java 25**, **Cleanroom 0.7.14-alpha** and **AE2 UEL v0.56.7** with its dependencies.
-2. Download `ae2craftableplus-0.1.jar` from [Releases](https://github.com/Vendory/AE2-UEL-Comfort/releases) and place it in your `mods` folder.
+2. Download `ae2uelcomfort-0.1.jar` from [Releases](https://github.com/Vendory/AE2-UEL-Comfort/releases) and place it in your `mods` folder.
 3. For the full multiplayer feature set, install the same addon version on the client and server.
+
+If you installed an earlier build of 0.1, back up your world and remove the previous JAR before installing this one. Update both sides together. The mod ID changed, so do not load both builds at once.
 
 To craft the **Universal Wireless Terminal**, combine an AE2 **Wireless Terminal** and a **Wireless Pattern Terminal** anywhere in the crafting grid. Link it to your ME network and charge it as you would a regular AE2 wireless terminal.
 
@@ -45,13 +47,13 @@ The test setup included Baubles 1.5.2, HEI 4.36.1 and ChromaticTooltips 1.0.0.
 | Left-click / right-click a completed order | Take a stack / half a stack |
 | `Shift` + left-click / right-click a completed order | Move items to your inventory / take one item |
 
-Reassign the terminal shortcut under **Options → Controls → AE2 Comfort**.
+Reassign the terminal shortcut under **Options → Controls → AE2 UEL Comfort**.
 
 ## Configuration
 
 Open the terminal’s **Settings** tab to change the layout, tab order, hotbar restocking, Pick Block behavior and blank pattern refills.
 
-For compatibility settings, edit `config/ae2craftableplus.cfg` and restart the game.
+For compatibility settings, edit `config/ae2uelcomfort.cfg` and restart the game.
 
 | Section | Settings |
 |---|---|
@@ -75,7 +77,7 @@ cd AE2-UEL-Comfort
 
 On Windows, run `.\gradlew.bat build "-PreleaseVersion=0.1"` in PowerShell. Use `.\gradlew.bat runClient` to launch a development client.
 
-The playable JAR is `build/libs/ae2craftableplus-0.1.jar`. Without `releaseVersion`, Gradle derives the development version from Git.
+The playable JAR is `build/libs/ae2uelcomfort-0.1.jar`. Without `releaseVersion`, Gradle derives the development version from Git.
 
 ## Issues
 

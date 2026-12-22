@@ -1,0 +1,8 @@
+{
+    "type": "ae2uelcomfort:universal_terminal",
+    "ingredients": [
+        { "item": "appliedenergistics2:wireless_terminal" },
+        { "item": "appliedenergistics2:wireless_pattern_terminal" }
+    ],
+    "result": { "item": "ae2uelcomfort:universal_terminal" }
+}

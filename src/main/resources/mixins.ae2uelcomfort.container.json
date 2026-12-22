@@ -1,0 +1,9 @@
+{
+  "package": "com.example.ae2uelcomfort.mixin",
+  "required": false,
+  "plugin": "com.example.ae2uelcomfort.compat.CompatibilityPlugin",
+  "target": "@env(DEFAULT)",
+  "minVersion": "0.8",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": ["ContainerCraftConfirmMixin"]
+}

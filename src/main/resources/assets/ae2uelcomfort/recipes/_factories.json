@@ -1,0 +1,5 @@
+{
+    "recipes": {
+        "universal_terminal": "com.example.ae2uelcomfort.terminal.UniversalRecipe$Factory"
+    }
+}

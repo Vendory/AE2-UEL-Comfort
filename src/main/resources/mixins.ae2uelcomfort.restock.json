@@ -1,0 +1,10 @@
+{
+  "package": "com.example.ae2uelcomfort.mixin.restock",
+  "required": false,
+  "plugin": "com.example.ae2uelcomfort.compat.CompatibilityPlugin",
+  "minVersion": "0.8",
+  "compatibilityLevel": "JAVA_25",
+  "refmap": "mixins.ae2uelcomfort.refmap.json",
+  "mixins": ["WindowClickMixin", "PatternShiftMixin"],
+  "client": ["PatternCountMixin"]
+}

@@ -1,0 +1,6 @@
+{
+    "parent": "item/generated",
+    "textures": {
+        "layer0": "ae2uelcomfort:items/universal_terminal"
+    }
+}
