@@ -219,6 +219,12 @@ public final class EncoderOpener {
         if (target == null) {
             return result;
         }
+        // В универсальном терминале это место и клик принадлежат JeiPatternButton.
+        // На вкладке шаблонов достаточно штатного «+». Позицию блока сохраняем для других окон.
+        EntityPlayerSP player = Minecraft.getMinecraft().player;
+        if (player != null && PatternTransfer.isSource(player.openContainer, player)) {
+            return result;
+        }
         Object parent = call(gui, "getParentScreen");
         if (isEncoderGui(parent instanceof GuiScreen ? (GuiScreen) parent : null)) {
             return result; // терминал уже под окном рецептов: «+» и так работает
